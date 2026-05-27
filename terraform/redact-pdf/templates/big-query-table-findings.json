@@ -1,0 +1,113 @@
+[
+    {
+      "name": "quote",
+      "type": "STRING",
+      "mode": "NULLABLE"
+    },
+    {
+      "name": "infoType",
+      "type": "RECORD",
+      "mode": "NULLABLE",
+      "fields": [
+        {
+          "name": "name",
+          "type": "STRING",
+          "mode": "NULLABLE"
+        },
+        {
+          "name": "sensitivityScore",
+          "type": "RECORD",
+          "mode": "NULLABLE",
+          "fields": [
+            {
+              "name": "score",
+              "type": "INTEGER",
+              "mode": "NULLABLE"
+            }
+          ]
+        },
+        {
+          "name": "version",
+          "type": "STRING",
+          "mode": "NULLABLE"
+        }
+      ]
+    },
+    {
+      "name": "likelihood",
+      "type": "STRING",
+      "mode": "NULLABLE"
+    },
+    {
+      "name": "location",
+      "type": "RECORD",
+      "mode": "NULLABLE",
+      "fields": [
+        {
+          "name": "byteRange",
+          "type": "RECORD",
+          "mode": "NULLABLE",
+          "fields": [
+            {
+              "name": "start",
+              "type": "INTEGER",
+              "mode": "NULLABLE"
+            },
+            {
+              "name": "end",
+              "type": "INTEGER",
+              "mode": "NULLABLE"
+            }
+          ]
+        },
+        {
+          "name": "codepointRange",
+          "type": "RECORD",
+          "mode": "NULLABLE",
+          "fields": [
+            {
+              "name": "start",
+              "type": "INTEGER",
+              "mode": "NULLABLE"
+            },
+            {
+              "name": "end",
+              "type": "INTEGER",
+              "mode": "NULLABLE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "createTime",
+      "type": "TIMESTAMP",
+      "mode": "NULLABLE"
+    },
+    {
+      "name": "findingId",
+      "type": "STRING",
+      "mode": "NULLABLE"
+    },
+    {
+      "name": "name",
+      "type": "STRING",
+      "mode": "NULLABLE"
+    },
+    {
+      "name": "resourceName",
+      "type": "STRING",
+      "mode": "NULLABLE"
+    },
+    {
+      "name": "triggerName",
+      "type": "STRING",
+      "mode": "NULLABLE"
+    },
+    {
+      "name": "jobName",
+      "type": "STRING",
+      "mode": "NULLABLE"
+    }
+  ]
+  
